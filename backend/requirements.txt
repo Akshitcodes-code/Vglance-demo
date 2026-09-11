@@ -3,11 +3,10 @@ uvicorn
 psycopg2-binary
 python-dotenv
 requests
-google-generativeai>=0.3.0
+google-genai
 yt-dlp
 openai-whisper
 easyocr
 torch
 torchvision
 torchaudio
-httpx
